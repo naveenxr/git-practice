@@ -25,3 +25,5 @@ here the ai features
 ## Login Message
 
 Welcome to our Frontend application.
+
+**New feature Added**
