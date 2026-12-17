@@ -7,3 +7,7 @@ This project is created to learn Git and GitHub.
 - Git Add
 - Git Commit
 - Git Push
+
+## My Learning
+I learned how to create a Git repository
+and push code to GitHub.
