@@ -25,6 +25,5 @@ here the ai features
 ## Login Message
 
 Welcome to our application.
-
-
-Hello
+ 
+ **New feature Added**
