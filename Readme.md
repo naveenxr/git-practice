@@ -26,4 +26,4 @@ here the ai features
 
 Welcome to our application.
  
- **New feature Added**
+**New feature Added**
